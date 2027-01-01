@@ -48,12 +48,9 @@ status:
   axioms: ["Classical.choice", "propext", "Quot.sound"]
 
 review:
-  status: "self-assessed"
-  notes: >-
-    The formal statements match the two bounds in the README. Challenge
-    is self-contained with Mathlib imports and contains two intentional
-    proof holes. Solution exports both checked proofs. The utility
-    calibration is specific to the rate-one exponential model.
+  status: "author-verified"
+  reviewers: ["Bo Cowgill"]
+  notes: "Bo Cowgill personally reviewed the formalization package."
 
 alignment:
   namespace: "UniformGeometryRegistry"
